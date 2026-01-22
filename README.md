@@ -1,19 +1,33 @@
 ## Hi there 👋
 
-<!--
-**nazwadi/nazwadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Engineer | Infrastructure & Security**
 
-Here are some ideas to get you started:
+Building scalable systems and game server infrastructure. Focused on backend development, cloud architecture, and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<p align="left">
-  <img src="https://api.boot.dev/v1/users/public/54b09766-37cb-4556-a7d4-23b92a9657ee/thumbnail" >
-</p>
+## 🔧 Current Projects
+
+- **EverQuest Emulator Tools** - Database migration utilities, server management APIs, and guild administration systems
+- **Infrastructure Automation** - Containerized deployments, monitoring dashboards, and performance optimization
+- **Backend Development** - RESTful APIs, database design, and distributed systems
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+
+## 🎯 Interests
+
+- Cloud infrastructure & containerization
+- Backend system design
+- Database optimization & migration
+- Game server architecture
+- Security engineering
+
+## 📫 Get in Touch
+
+Open to collaboration on infrastructure, backend, and security projects.
